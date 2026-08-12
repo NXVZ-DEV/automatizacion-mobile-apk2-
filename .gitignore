@@ -1,0 +1,16 @@
+# Compilados de Java y Maven
+target/
+*.class
+
+# IDE (IntelliJ IDEA)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Logs y temporales
+*.log
+.DS_Store
+
+# Reportes locales
+/target/cucumber-reports/
