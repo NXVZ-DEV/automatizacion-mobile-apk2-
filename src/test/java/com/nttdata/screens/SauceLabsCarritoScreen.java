@@ -48,7 +48,7 @@ public class SauceLabsCarritoScreen {
                 + "new UiSelector().text(\"" + nombreProducto + "\"))";
         driver.findElement(AppiumBy.androidUIAutomator(scrollCommand));
 
-        // 2. Clic directo en la imagen (productIV) del mismo ViewGroup donde está el nombre
+        // 2. Clic directo en la imagen
         By xpathImagenProducto = AppiumBy.xpath(
                 "//android.widget.TextView[@text='" + nombreProducto + "']/parent::android.view.ViewGroup/android.widget.ImageView[@resource-id='com.saucelabs.mydemoapp.android:id/productIV']"
                         + " | //android.widget.ImageView[@content-desc='" + nombreProducto + "']"
@@ -63,7 +63,7 @@ public class SauceLabsCarritoScreen {
         AndroidDriver driver = getDriver();
         WebDriverWait wait = new WebDriverWait(driver, TIMEOUT);
 
-        // Si se requieren más de 1 unidad, presionamos '+' (unidades - 1) veces
+        // Si se requieren más de 1 unidad
         for (int i = 1; i < unidades; i++) {
             WebElement btnPlus = wait.until(ExpectedConditions.elementToBeClickable(btnMasUnidades));
             btnPlus.click();
